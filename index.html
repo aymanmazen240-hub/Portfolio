@@ -1,542 +1,82 @@
 <!DOCTYPE html>
-<html>
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mazen Ayman Ahmed</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
-body{background:#fff;color:#222}
-nav{display:flex;justify-content:space-between;padding:15px;align-items:center}
-nav a{margin
-
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080808">
 <title>Mazen Ayman Ahmed | Portfolio</title>
-
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-  scroll-behavior: smooth;
-}
-
-:root {
-  --gold: #d6ad60;
-  --black: #080808;
-  --gray: #aaa;
-}
-
-body {
-  background: var(--black);
-  color: white;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-header {
-  position: fixed;
-  top: 0;
-  width: 100%;
-  z-index: 100;
-  padding: 22px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: rgba(8,8,8,.95);
-  border-bottom: 1px solid #292929;
-}
-
-.logo {
-  color: var(--gold);
-  font-size: 24px;
-  font-weight: bold;
-}
-
-.logo span {
-  color: white;
-}
-
-nav {
-  display: flex;
-  gap: 25px;
-}
-
-nav a {
-  color: #ccc;
-  font-size: 14px;
-  transition: .3s;
-}
-
-nav a:hover {
-  color: var(--gold);
-}
-
-.menu-btn {
-  display: none;
-  background: none;
-  border: none;
-  color: var(--gold);
-  font-size: 28px;
-}
-
-.hero {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  padding: 130px 10% 70px;
-  position: relative;
-  overflow: hidden;
-}
-
-.hero:before {
-  content: "";
-  position: absolute;
-  width: 400px;
-  height: 400px;
-  background: var(--gold);
-  filter: blur(180px);
-  opacity: .15;
-  right: -100px;
-  top: 100px;
-}
-
-.hero-content {
-  position: relative;
-  z-index: 2;
-  max-width: 750px;
-}
-
-.tag {
-  color: var(--gold);
-  letter-spacing: 4px;
-  font-size: 13px;
-  margin-bottom: 25px;
-}
-
-.hero h1 {
-  font-size: clamp(45px, 8vw, 80px);
-  line-height: 1.15;
-  margin-bottom: 25px;
-}
-
-.hero h1 span,
-.section-title span {
-  color: var(--gold);
-}
-
-.hero p {
-  color: var(--gray);
-  font-size: 17px;
-  line-height: 1.9;
-  max-width: 600px;
-}
-
-.buttons {
-  display: flex;
-  gap: 15px;
-  flex-wrap: wrap;
-  margin-top: 35px;
-}
-
-.btn {
-  padding: 15px 27px;
-  border: 1px solid var(--gold);
-  border-radius: 5px;
-  display: inline-block;
-  transition: .3s;
-  font-weight: bold;
-}
-
-.btn.primary {
-  background: var(--gold);
-  color: #080808;
-}
-
-.btn:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 0 25px #d6ad6044;
-}
-
-section {
-  padding: 100px 10%;
-}
-
-.section-title {
-  text-align: center;
-  margin-bottom: 55px;
-}
-
-.section-title small {
-  color: var(--gold);
-  letter-spacing: 4px;
-}
-
-.section-title h2 {
-  font-size: 38px;
-  margin-top: 15px;
-}
-
-.about,
-.projects {
-  background: #111;
-}
-
-.about-content {
-  max-width: 850px;
-  margin: auto;
-  text-align: center;
-}
-
-.about-content p {
-  color: var(--gray);
-  line-height: 2;
-  font-size: 17px;
-}
-
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 20px;
-}
-
-.skill {
-  padding: 30px 20px;
-  background: #141414;
-  border: 1px solid #292929;
-  border-radius: 10px;
-  text-align: center;
-  transition: .3s;
-}
-
-.skill:hover,
-.project:hover {
-  border-color: var(--gold);
-  transform: translateY(-7px);
-}
-
-.skill h3 {
-  color: var(--gold);
-  margin-bottom: 15px;
-}
-
-.skill p,
-.project p {
-  color: var(--gray);
-  line-height: 1.8;
-}
-
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 25px;
-}
-
-.project {
-  padding: 30px;
-  background: #181818;
-  border: 1px solid #303030;
-  border-radius: 12px;
-  transition: .3s;
-}
-
-.number {
-  color: var(--gold);
-  letter-spacing: 3px;
-  font-size: 13px;
-}
-
-.project h3 {
-  font-size: 23px;
-  margin: 20px 0;
-}
-
-.type {
-  display: inline-block;
-  margin-top: 20px;
-  color: var(--gold);
-  font-size: 13px;
-}
-
-.contact {
-  text-align: center;
-}
-
-.contact p {
-  color: var(--gray);
-  line-height: 1.9;
-  margin-bottom: 25px;
-}
-
-footer {
-  padding: 30px 10%;
-  text-align: center;
-  border-top: 1px solid #292929;
-  color: var(--gray);
-  font-size: 13px;
-}
-
-footer span {
-  color: var(--gold);
-}
-
-.reveal {
-  opacity: 0;
-  transform: translateY(25px);
-  transition: .8s;
-}
-
-.reveal.show {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-@media(max-width:750px) {
-  header {
-    padding: 18px 6%;
-  }
-
-  .menu-btn {
-    display: block;
-    cursor: pointer;
-  }
-
-  nav {
-    display: none;
-    position: absolute;
-    top: 70px;
-    left: 0;
-    width: 100%;
-    padding: 25px;
-    background: #111;
-    flex-direction: column;
-    text-align: center;
-  }
-
-  nav.active {
-    display: flex;
-  }
-
-  .hero {
-    padding: 130px 7% 80px;
-  }
-
-  .hero h1 {
-    font-size: 45px;
-  }
-
-  section {
-    padding: 75px 7%;
-  }
-
-  .skills-grid,
-  .project-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .section-title h2 {
-    font-size: 30px;
-  }
-}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0f0f1e;color:white}
+nav{display:flex;justify-content:space-between;padding:20px;background:#0f0f1e;position:sticky;top:0}
+nav b{color:#ff2e88;font-size:22px}
+nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
+.hero{text-align:center;padding:50px 20px}
+.avatar{width:150px;height:150px;background:#ff2e88;border-radius:50%;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;font-size:60px;font-weight:bold;border:4px solid white}
+.hero h1{font-size:32px;line-height:1.2}
+.hero h1 span{color:#ff2e88}
+.hero p{color:#ccc;margin:15px 0}
+.btn{background:#ff2e88;color:white;padding:12px 25px;border-radius:25px;display:inline-block;text-decoration:none;margin:5px;font-weight:bold}
+.btn2{background:transparent;border:2px solid #ff2e88}
+section{padding:40px 20px;max-width:900px;margin:auto}
+h2{font-size:28px;margin-bottom:20px;text-align:center}
+h2 span{color:#ff2e88}
+.card{background:#1a1a2e;padding:20px;border-radius:15px;margin-bottom:15px;border:1px solid #333}
+.card h3{color:#ff2e88;margin-bottom:8px}
+.card p{color:#ccc;font-size:14px;line-height:1.6}
+.skill{margin-bottom:15px}
+.skill b{display:flex;justify-content:space-between}
+.bar{background:#333;height:10px;border-radius:10px;margin-top:5px;overflow:hidden}
+.fill{height:100%;background:#ff2e88}
+footer{text-align:center;padding:30px;color:#888;background:#0a0a15}
 </style>
 </head>
-
 <body>
+<nav><b>MAZEN.</b><div><a href="#">Home</a><a href="#projects">Projects</a><a href="#certs">Certificates</a></div></nav>
 
-<header>
-  <a href="#home" class="logo">MAZEN<span>.</span></a>
+<div class="hero">
+<div class="avatar">MA</div>
+<p>WELCOME TO MY WORLD</p>
+<h1>I'm <span>Mazen<br>Ayman Ahmed</span></h1>
+<p>Computer Science Student | Web Designer | Digital Creator<br>I enjoy building creative digital experiences and turning ideas into reality.</p>
+<a class="btn" href="#projects">View My Work</a>
+<a class="btn btn2" href="#contact">Contact Me</a>
+</div>
 
-  <button class="menu-btn" id="menuBtn">☰</button>
-
-  <nav id="nav">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
-
-<main>
-
-<section class="hero" id="home">
-  <div class="hero-content reveal">
-    <div class="tag">WELCOME TO MY WORLD</div>
-
-    <h1>
-      I'm Mazen<br>
-      <span>Ayman Ahmed</span>
-    </h1>
-
-    <p>
-      Computer Science Student | Web Designer | Digital Creator.
-      I enjoy building creative digital experiences and turning
-      ideas into reality through technology.
-    </p>
-
-    <div class="buttons">
-      <a href="#projects" class="btn primary">Explore My Work</a>
-      <a href="#contact" class="btn">Contact Me</a>
-    </div>
-  </div>
+<section>
+<h2>About <span>Me</span></h2>
+<div class="card"><p>My name is Mazen Ayman Ahmed. I'm a first-year Computers and Information student passionate about programming, web development and digital technology. I'm continuously learning, building projects and improving my skills to create useful digital solutions.</p></div>
 </section>
 
-<section class="about" id="about">
-  <div class="section-title reveal">
-    <small>WHO AM I</small>
-    <h2>About <span>Me</span></h2>
-  </div>
-
-  <div class="about-content reveal">
-    <p>
-      My name is Mazen Ayman Ahmed.
-      I'm a first-year Computers and Information student
-      passionate about programming, web development and
-      digital technology.
-
-      I'm continuously learning, building projects and
-      improving my skills to create useful digital solutions.
-    </p>
-  </div>
+<section>
+<h2>My <span>Skills</span></h2>
+<div class="skill"><b><span>HTML & CSS</span><span>95%</span></b><div class="bar"><div class="fill" style="width:95%"></div></div></div>
+<div class="skill"><b><span>JavaScript</span><span>85%</span></b><div class="bar"><div class="fill" style="width:85%"></div></div></div>
+<div class="skill"><b><span>C++ Programming</span><span>88%</span></b><div class="bar"><div class="fill" style="width:88%"></div></div></div>
+<div class="skill"><b><span>Problem Solving</span><span>92%</span></b><div class="bar"><div class="fill" style="width:92%"></div></div></div>
 </section>
 
-<section id="skills">
-  <div class="section-title reveal">
-    <small>WHAT I DO</small>
-    <h2>My <span>Skills</span></h2>
-  </div>
-
-  <div class="skills-grid">
-    <div class="skill reveal">
-      <h3>HTML & CSS</h3>
-      <p>Creating modern and responsive websites.</p>
-    </div>
-
-    <div class="skill reveal">
-      <h3>JavaScript</h3>
-      <p>Learning interactive web development.</p>
-    </div>
-
-    <div class="skill reveal">
-      <h3>C++ Programming</h3>
-      <p>Programming fundamentals and problem solving.</p>
-    </div>
-  </div>
+<section id="projects">
+<h2>Featured <span>Projects</span></h2>
+<div class="card"><h3>PROJECT 01 - Code Masters</h3><p>A learning project focused on programming fundamentals through educational flashcards and quizzes.</p></div>
+<div class="card"><h3>PROJECT 02 - Smart Attendance</h3><p>Arduino-based smart attendance system using RFID to automate student attendance.</p></div>
+<div class="card"><h3>PROJECT 03 - Football Game</h3><p>Fun interactive football game built with web technologies.</p></div>
+<div class="card"><h3>PROJECT 04 - Tic Tac Toe - C++</h3><p>Classic Tic Tac Toe game in C++ with 2-player mode and smart logic.</p></div>
+<div class="card"><h3>PROJECT 05 - Calculator - C++</h3><p>Calculator in C++ that does + - * / with clean menu.</p></div>
+<div class="card"><h3>PROJECT 06 - Student Grades System - C++</h3><p>System to add students, calculate grades and average.</p></div>
 </section>
 
-<section class="projects" id="projects">
-  <div class="section-title reveal">
-    <small>MY WORK</small>
-    <h2>Featured <span>Projects</span></h2>
-  </div>
-
-  <div class="project-grid">
-
-    <article class="project reveal">
-      <div class="number">PROJECT 01</div>
-      <h3>Code Masters</h3>
-      <p>
-        A learning project focused on programming fundamentals
-        through educational flashcards and digital content.
-      </p>
-      <div class="type">Education / Web Development</div>
-    </article>
-
-    <article class="project reveal">
-      <div class="number">PROJECT 02</div>
-      <h3>Smart Attendance</h3>
-      <p>
-        A university project exploring RFID technology
-        for student attendance management using Arduino.
-      </p>
-      <div class="type">Arduino / Technology</div>
-    </article>
-
-    <article class="project reveal">
-      <div class="number">PROJECT 03</div>
-      <h3>Football Game</h3>
-      <p>
-        An experimental browser-based football game
-        developed while learning HTML, CSS and JavaScript.
-      </p>
-      <div class="type">Game Development</div>
-    </article>
-
-    <article class="project reveal">
-      <div class="number">PROJECT 04</div>
-      <h3>Personal Portfolio</h3>
-      <p>
-        My personal website to present my skills,
-        learning journey and development projects.
-      </p>
-      <div class="type">Web Design</div>
-    </article>
-
-  </div>
+<section id="certs">
+<h2>My <span>Certificates</span></h2>
+<div class="card"><h3>Computer Hardware Basics - Cisco</h3><p>Certified in computer hardware fundamentals from Cisco Networking Academy.</p></div>
+<div class="card"><h3>Cybersecurity Workshop - Innovation University</h3><p>Workshop on cybersecurity basics, threats and protection.</p></div>
 </section>
 
-<section class="contact" id="contact">
-  <div class="section-title reveal">
-    <small>LET'S CONNECT</small>
-    <h2>Contact <span>Me</span></h2>
-  </div>
-
-  <div class="reveal">
-    <p>
-      Have an idea or a project in mind?<br>
-      Let's connect and create something amazing.
-    </p>
-
-    <a href="mailto:YOUR_EMAIL@example.com"
-       class="btn primary">Send Me an Email</a>
-  </div>
+<section id="contact">
+<h2>Contact <span>Me</span></h2>
+<div class="card" style="text-align:center"><p>Let's work together!<br><br>GitHub: aymanmazen240-hub<br>Email: mazenayman@email.com</p><br><a class="btn" href="#">Contact Me</a></div>
 </section>
 
-</main>
-
-<footer>
-  <p>© 2026 <span>Mazen Ayman Ahmed</span>. All Rights Reserved.</p>
-  <p style="margin-top:10px">Designed with passion.</p>
-</footer>
-
-<script>
-const menuBtn = document.getElementById("menuBtn");
-const nav = document.getElementById("nav");
-
-menuBtn.addEventListener("click", () => {
-  const opened = nav.classList.toggle("active");
-  menuBtn.textContent = opened ? "✕" : "☰";
-});
-
-document.querySelectorAll("#nav a").forEach(link => {
-  link.addEventListener("click", () => {
-    nav.classList.remove("active");
-    menuBtn.textContent = "☰";
-  });
-});
-
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("show");
-    }
-  });
-}, { threshold: 0.12 });
-
-document.querySelectorAll(".reveal").forEach(element => {
-  observer.observe(element);
-});
-</script>
-
+<footer>© 2026 Mazen Ayman Ahmed. All Rights Reserved.</footer>
 </body>
 </html>
 
